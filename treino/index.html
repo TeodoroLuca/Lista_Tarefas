@@ -1,0 +1,26 @@
+    <!DOCTYPE html>
+    <html lang="pt-br">
+    <head>
+    <meta charset="UTF-8">
+    <title>Lista de Tarefas</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+    <div class="container" id="tela-login">
+        <h1>👋 Bem-vindo!</h1>
+        <input type="text" id="nome-usuario" placeholder="Digite seu nome">
+        <button onclick="entrar()">Entrar</button>
+    </div>
+
+    <div class="container" id="app" style="display: none;">
+        <h1 id="boas-vindas"></h1>
+        <div class="input-group">
+        <input type="text" id="nova-tarefa" placeholder="Digite uma tarefa...">
+        <button onclick="adicionarTarefa()">Adicionar</button>
+        </div>
+        <ul id="lista-tarefas"></ul>
+    </div>
+
+    <script src="script.js"></script>
+    </body>
+    </html>
